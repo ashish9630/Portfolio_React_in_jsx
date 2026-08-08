@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.project-container{
+    min-height: 100vh;
+    background-color: #08121f;
+    padding: 80px;
+    color: white;
+}
+
+/* Title */
+.project-title{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+
+.project-title span{
+    color: #00e5ff;
+}
+
+/* Project Box */
+.project-box{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Card */
+.project-card{
+    background-color: #111827;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,229,255,0.2);
+    transition: 0.3s;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+/* Image */
+.project-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Content */
+.project-card h2{
+    color: #00e5ff;
+    padding: 20px 20px 10px;
+}
+
+.project-card p{
+    padding: 0 20px 20px;
+    line-height: 28px;
+    color: #d1d5db;
+}
+
+/* Button */
+.project-card button{
+    margin: 0 20px 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background-color: #00e5ff;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #00e5ff;
+    transition: 0.3s;
+}
+
+.project-card button:hover{
+    transform: scale(1.05);
+}

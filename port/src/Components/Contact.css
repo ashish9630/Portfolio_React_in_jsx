@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contact-container{
+    min-height: 100vh;
+    background-color: #08121f;
+    padding: 80px;
+    color: white;
+}
+
+/* Title */
+.contact-title{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+.contact-title span{
+    color: #00e5ff;
+}
+
+/* Form Box */
+.contact-box{
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Inputs */
+.contact-box input,
+.contact-box textarea{
+    width: 100%;
+    padding: 18px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background-color: #111827;
+    color: white;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(0,229,255,0.2);
+}
+
+/* Button */
+.contact-box button{
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #00e5ff;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.contact-box button:hover{
+    transform: scale(1.03);
+}

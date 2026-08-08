@@ -1,0 +1,59 @@
+/* Navbar.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fixed Header */
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 80px;
+    background-color: #111827;
+
+    z-index: 1000;
+}
+
+/* Logo */
+.logo{
+    color: #00e5ff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Nav */
+.nav{
+    display: flex;
+    gap: 20px;
+}
+
+.nav a{
+    text-decoration: none;
+}
+
+/* Buttons */
+.nav button{
+    padding: 10px 20px;
+    border: none;
+    background-color: #00e5ff;
+    color: black;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00e5ff;
+}
